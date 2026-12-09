@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Componentes Tailwindcss</title>
+    <style type="text/tailwindcss">
+        @theme { 
+
+--color-text-50: hsl(164, 44%, 95%);
+--color-text-100: hsl(164, 45%, 90%);
+--color-text-200: hsl(164, 43%, 80%);
+--color-text-300: hsl(164, 44%, 70%);
+--color-text-400: hsl(164, 44%, 60%);
+--color-text-500: hsl(164, 44%, 50%);
+--color-text-600: hsl(164, 44%, 40%);
+--color-text-700: hsl(164, 44%, 30%);
+--color-text-800: hsl(164, 43%, 20%);
+--color-text-900: hsl(164, 45%, 10%);
+--color-text-950: hsl(164, 44%, 5%);
+
+--color-background-50: hsl(150, 38%, 95%);
+--color-background-100: hsl(151, 41%, 90%);
+--color-background-200: hsl(150, 39%, 80%);
+--color-background-300: hsl(150, 40%, 70%);
+--color-background-400: hsl(150, 40%, 60%);
+--color-background-500: hsl(150, 40%, 50%);
+--color-background-600: hsl(150, 40%, 40%);
+--color-background-700: hsl(150, 40%, 30%);
+--color-background-800: hsl(150, 39%, 20%);
+--color-background-900: hsl(151, 41%, 10%);
+--color-background-950: hsl(150, 38%, 5%);
+
+--color-primary-50: hsl(160, 46%, 95%);
+--color-primary-100: hsl(159, 45%, 90%);
+--color-primary-200: hsl(160, 47%, 80%);
+--color-primary-300: hsl(160, 46%, 70%);
+--color-primary-400: hsl(160, 47%, 60%);
+--color-primary-500: hsl(160, 47%, 50%);
+--color-primary-600: hsl(160, 47%, 40%);
+--color-primary-700: hsl(160, 46%, 30%);
+--color-primary-800: hsl(160, 47%, 20%);
+--color-primary-900: hsl(159, 45%, 10%);
+--color-primary-950: hsl(160, 46%, 5%);
+
+--color-secondary-50: hsl(205, 46%, 95%);
+--color-secondary-100: hsl(209, 45%, 90%);
+--color-secondary-200: hsl(208, 47%, 80%);
+--color-secondary-300: hsl(208, 46%, 70%);
+--color-secondary-400: hsl(208, 47%, 60%);
+--color-secondary-500: hsl(208, 47%, 50%);
+--color-secondary-600: hsl(208, 47%, 40%);
+--color-secondary-700: hsl(208, 46%, 30%);
+--color-secondary-800: hsl(207, 47%, 20%);
+--color-secondary-900: hsl(209, 45%, 10%);
+--color-secondary-950: hsl(210, 46%, 5%);
+
+--color-accent-50: hsl(225, 46%, 95%);
+--color-accent-100: hsl(224, 45%, 90%);
+--color-accent-200: hsl(225, 47%, 80%);
+--color-accent-300: hsl(225, 46%, 70%);
+--color-accent-400: hsl(225, 47%, 60%);
+--color-accent-500: hsl(225, 47%, 50%);
+--color-accent-600: hsl(225, 47%, 40%);
+--color-accent-700: hsl(225, 46%, 30%);
+--color-accent-800: hsl(225, 47%, 20%);
+--color-accent-900: hsl(224, 45%, 10%);
+--color-accent-950: hsl(225, 46%, 5%);
+
+ --color-success-50: hsl(113, 69%, 95%);
+--color-success-100: hsl(117, 69%, 90%);
+--color-success-200: hsl(116, 71%, 80%);
+--color-success-300: hsl(116, 70%, 70%);
+--color-success-400: hsl(116, 70%, 60%);
+--color-success-500: hsl(116, 70%, 50%);
+--color-success-600: hsl(116, 70%, 40%);
+--color-success-700: hsl(116, 70%, 30%);
+--color-success-800: hsl(116, 71%, 20%);
+--color-success-900: hsl(117, 69%, 10%);
+--color-success-950: hsl(117, 69%, 5%);
+
+--color-warning-50: hsl(53, 100%, 95%);
+--color-warning-100: hsl(52, 100%, 90%);
+--color-warning-200: hsl(52, 100%, 80%);
+--color-warning-300: hsl(52, 100%, 70%);
+--color-warning-400: hsl(52, 100%, 60%);
+--color-warning-500: hsl(52, 100%, 50%);
+--color-warning-600: hsl(52, 100%, 40%);
+--color-warning-700: hsl(52, 100%, 30%);
+--color-warning-800: hsl(52, 100%, 20%);
+--color-warning-900: hsl(52, 100%, 10%);
+--color-warning-950: hsl(51, 100%, 5%);
+
+--color-error-50: hsl(357, 77%, 95%);
+--color-error-100: hsl(359, 80%, 90%);
+--color-error-200: hsl(358, 80%, 80%);
+--color-error-300: hsl(358, 80%, 70%);
+--color-error-400: hsl(358, 80%, 60%);
+--color-error-500: hsl(358, 80%, 50%);
+--color-error-600: hsl(358, 80%, 40%);
+--color-error-700: hsl(358, 80%, 30%);
+--color-error-800: hsl(358, 80%, 20%);
+--color-error-900: hsl(359, 80%, 10%);
+--color-error-950: hsl(0, 77%, 5%);
+
+}
+
+body {
+  font-family: 'Cantarell';
+  font-weight: 400;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: 'Rubik';
+  font-weight: 700;
+}
+</style>
+
+</head>
+<body>
+    
+<section>
+    <h1>Botones</h1>
+    
+</section>
+
+<section>
+    <h1>Alerts</h1>
+    <div class="flex w-full max-w-sm overflow-hidden bg-white rounded-lg shadow-md dark:bg-gray-800">
+    <div class="flex items-center justify-center w-12 bg-emerald-500">
+        <svg class="w-6 h-6 text-white fill-current" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 3.33331C10.8 3.33331 3.33337 10.8 3.33337 20C3.33337 29.2 10.8 36.6666 20 36.6666C29.2 36.6666 36.6667 29.2 36.6667 20C36.6667 10.8 29.2 3.33331 20 3.33331ZM16.6667 28.3333L8.33337 20L10.6834 17.65L16.6667 23.6166L29.3167 10.9666L31.6667 13.3333L16.6667 28.3333Z" />
+        </svg>
+    </div>
+
+    <div class="px-4 py-2 -mx-3">
+        <div class="mx-3">
+            <span class="font-semibold text-emerald-500 dark:text-emerald-400">Success</span>
+            <p class="text-sm text-gray-600 dark:text-gray-200">Your account was registered!</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<button type="button" class="text-fg-brand bg-background-500 border border-brand hover:bg-brand hover:text-body focus:ring-4 focus:ring-brand-subtle font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Brand</button>
+<button type="button" class="text-body bg-background-100 border border-default hover:bg-neutral-secondary-soft hover:text-heading focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Gray</button>
+<button type="button" class="text-success bg-success-300 border border-success hover:bg-success hover:text-body focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Success</button>
+<button type="button" class="text-danger bg-error-500 border border-danger hover:bg-danger hover:text-body focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Danger</button>
+<button type="button" class="text-warning bg-warning-300 border border-warning hover:bg-warning hover:text-body focus:ring-4 focus:ring-neutral-tertiary font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">Warning</button>
+
+</body>
+</html>
